@@ -1,0 +1,10 @@
+item.wrench.name=扳手
+item.rock.name=岩石
+item.catapult.name=投石机
+item.fireProjectile.name=火弹
+entity.catapult.name=投石机
+entity.catapult.power=威力
+entity.catapult.reload=装填
+entity.catapult.reloading=装填中...
+entity.catapult.loaded=发射
+entity.catapult.shooting=发射中...
